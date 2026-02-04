@@ -1,0 +1,36 @@
+version: 2.10.0
+apkFileName: doodle_army_2_mini_militia_4.0.11_androidapksbox.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 11
+  targetSdkVersion: 23
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 217
+  versionName: 4.0.11
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  placeholder.txt: 8
+  build-data.properties: 8
+  fabric/io.fabric.sdk.android.fabric.properties: 8
+  fabric/com.crashlytics.sdk.android.crashlytics.properties: 8
+  fabric/com.crashlytics.sdk.android.crashlytics-core.properties: 8
+  fabric/com.crashlytics.sdk.android.crashlytics-ndk.properties: 8
+  fabric/com.crashlytics.sdk.android.answers.properties: 8
+  fabric/com.crashlytics.sdk.android.beta.properties: 8
+  com/androidquery/util/web_image.html: 8
+  jsr305_annotations/Jsr305_annotations.gwt.xml: 8
+doNotCompress:
+- resources.arsc
+- assets/da2sound16.ckb
+- mp3
+- png
+- res/raw/amazon_gc_prototype.zip
